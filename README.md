@@ -1,1 +1,1 @@
-# my-pythin-project
+# my-python-project
